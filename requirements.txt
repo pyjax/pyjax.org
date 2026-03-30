@@ -30,7 +30,7 @@ ordered-set==4.1.0
     # via pelican
 pelican==4.11.0
     # via pyjax-org
-pygments==2.18.0
+pygments==2.20.0
     # via
     #   pelican
     #   rich
